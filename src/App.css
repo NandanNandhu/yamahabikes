@@ -1,0 +1,366 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+html {
+  scroll-behavior: smooth;
+}
+
+#iery21 {
+  font-family: Comic Sans MS, cursive, sans-serif;
+  color: rgba(0, 0, 0, 1);
+  background-image: url("https://cdn.grapesjs.com/workspaces/cmjay07bk0bqxxbunvim3tpog/assets/fbf7e03b-5915-413f-81a1-1ce500c169e1__reed.jpg");
+  background-position: 0% 0%;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  background-attachment: scroll;
+  background-origin: padding-box;
+}
+
+#ifetkp {
+  padding: 10px;
+  position: relative;
+  bottom: 30px;
+  background-color: rgba(36, 0, 255, 1);
+  font-size: 50px;
+  color: rgba(255, 255, 255, 1);
+  font-family: Arial Black, Gadget, sans-serif;
+}
+
+#iad109 {
+  text-align: center;
+}
+
+#irwihn {
+  color: black;
+  width: 401px;
+  height: 225px;
+  position: relative;
+  right: 40px;
+  bottom: 20px;
+}
+
+#i91y6a {
+  padding: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgba(255, 255, 255, 1);
+  background-color: rgba(0, 0, 0, 1);
+  position: relative;
+  left: 900px;
+  bottom: 250px;
+}
+
+#ilkg5x {
+  color: rgb(232, 232, 232);
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-variant-ligatures: normal;
+  font-variant-caps: normal;
+  font-weight: 400;
+  letter-spacing: normal;
+  orphans: 2;
+  text-align: start;
+  text-indent: 0px;
+  text-transform: none;
+  widows: 2;
+  word-spacing: 0px;
+  -webkit-text-stroke-width: 0px;
+  white-space: normal;
+  background-color: rgb(31, 31, 31);
+  text-decoration-thickness: initial;
+  text-decoration-style: initial;
+  text-decoration-color: initial;
+}
+
+#ic8woh {
+  color: rgb(153, 195, 255);
+  text-decoration: none;
+  -webkit-tap-highlight-color: rgba(255, 255, 255, 0.1);
+  outline: 0px;
+}
+
+#i1x9b4 {
+  color: rgb(153, 195, 255);
+  text-decoration: none;
+  -webkit-tap-highlight-color: rgba(255, 255, 255, 0.1);
+  outline: 0px;
+}
+
+#ihprl9 {
+  color: rgb(232, 232, 232);
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-variant-ligatures: normal;
+  font-variant-caps: normal;
+  font-weight: 400;
+  letter-spacing: normal;
+  orphans: 2;
+  text-align: start;
+  text-indent: 0px;
+  text-transform: none;
+  widows: 2;
+  word-spacing: 0px;
+  -webkit-text-stroke-width: 0px;
+  white-space: normal;
+  background-color: rgb(31, 31, 31);
+  text-decoration-thickness: initial;
+  text-decoration-style: initial;
+  text-decoration-color: initial;
+}
+
+#ikuin2 {
+  color: rgb(232, 232, 232);
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-variant-ligatures: normal;
+  font-variant-caps: normal;
+  font-weight: 400;
+  letter-spacing: normal;
+  orphans: 2;
+  text-align: start;
+  text-indent: 0px;
+  text-transform: none;
+  widows: 2;
+  word-spacing: 0px;
+  -webkit-text-stroke-width: 0px;
+  white-space: normal;
+  background-color: rgb(31, 31, 31);
+  text-decoration-thickness: initial;
+  text-decoration-style: initial;
+  text-decoration-color: initial;
+}
+
+#ijl3wa {
+  color: rgb(232, 232, 232);
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-variant-ligatures: normal;
+  font-variant-caps: normal;
+  font-weight: 400;
+  letter-spacing: normal;
+  orphans: 2;
+  text-align: start;
+  text-indent: 0px;
+  text-transform: none;
+  widows: 2;
+  word-spacing: 0px;
+  -webkit-text-stroke-width: 0px;
+  white-space: normal;
+  background-color: rgb(31, 31, 31);
+  text-decoration-thickness: initial;
+  text-decoration-style: initial;
+  text-decoration-color: initial;
+}
+
+#iwgabk {
+  color: rgb(232, 232, 232);
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-variant-ligatures: normal;
+  font-variant-caps: normal;
+  font-weight: 400;
+  letter-spacing: normal;
+  orphans: 2;
+  text-align: start;
+  text-indent: 0px;
+  text-transform: none;
+  widows: 2;
+  word-spacing: 0px;
+  -webkit-text-stroke-width: 0px;
+  white-space: normal;
+  background-color: rgb(31, 31, 31);
+  text-decoration-thickness: initial;
+  text-decoration-style: initial;
+  text-decoration-color: initial;
+}
+
+#ie6byf {
+  color: rgb(232, 232, 232);
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-variant-ligatures: normal;
+  font-variant-caps: normal;
+  font-weight: 400;
+  letter-spacing: normal;
+  orphans: 2;
+  text-align: start;
+  text-indent: 0px;
+  text-transform: none;
+  widows: 2;
+  word-spacing: 0px;
+  -webkit-text-stroke-width: 0px;
+  white-space: normal;
+  background-color: rgb(31, 31, 31);
+  text-decoration-thickness: initial;
+  text-decoration-style: initial;
+  text-decoration-color: initial;
+}
+
+#i7s0el {
+  color: rgba(255, 255, 255, 1);
+}
+
+#izr10w {
+  color: black;
+  width: 417px;
+  height: 234px;
+  position: relative;
+  bottom: 150px;
+  right: 40px;
+}
+
+#ixl51l {
+  padding: 10px;
+  position: relative;
+  left: 820px;
+  bottom: 370px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgba(255, 255, 255, 1);
+  background-color: rgba(0, 0, 0, 1);
+}
+
+#iwo3y5 {
+  padding: 10px;
+  position: relative;
+  left: 800px;
+  bottom: 450px;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: rgba(39, 19, 19, 1);
+  color: rgba(255, 210, 210, 1);
+}
+
+#iwlpyl {
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: normal;
+  color: rgb(158, 158, 158);
+  padding: 0px;
+  font-style: normal;
+  font-variant-ligatures: normal;
+  font-variant-caps: normal;
+  font-weight: 400;
+  orphans: 2;
+  text-align: start;
+  text-indent: 0px;
+  text-transform: none;
+  widows: 2;
+  word-spacing: 0px;
+  -webkit-text-stroke-width: 0px;
+  white-space: normal;
+  background-color: rgb(31, 31, 31);
+  text-decoration-thickness: initial;
+  text-decoration-style: initial;
+  text-decoration-color: initial;
+}
+
+#i5zqc8 {
+  color: black;
+  width: 407px;
+  height: 230px;
+  position: relative;
+  bottom: 250px;
+  right: 30px;
+}
+
+#ig4aou-3 {
+  color: black;
+  width: 208px;
+  height: 143px;
+  margin-top: 0px;
+  margin-right: 135px;
+  margin-bottom: 0px;
+  margin-left: 0px;
+  position: relative;
+  left: 840px;
+}
+
+#ig4aou-4 {
+  color: black;
+  width: 143px;
+  height: 143px;
+}
+
+#i1r1r7 {
+  padding: 10px;
+  position: relative;
+  bottom: 300px;
+  font-family: Arial Black, Gadget, sans-serif;
+  color: rgba(255, 227, 227, 1);
+  background-color: rgba(48, 0, 0, 1);
+}
+
+#i4ug0d {
+  text-align: center;
+}
+
+#iajrzg {
+  padding: 10px;
+  position: relative;
+  bottom: 100px;
+  background-color: rgba(255, 0, 0, 1);
+  border-top-left-radius: 100px;
+  border-top-right-radius: 100px;
+  border-bottom-left-radius: 100px;
+  border-bottom-right-radius: 100px;
+  border-top-width: 500px;
+  border-right-width: 500px;
+  border-bottom-width: 500px;
+  border-left-width: 500px;
+  border-top-style: none;
+  border-right-style: none;
+  border-bottom-style: none;
+  border-left-style: none;
+  border-top-color: rgba(231, 231, 231, 1);
+  border-right-color: rgba(231, 231, 231, 1);
+  border-bottom-color: rgba(231, 231, 231, 1);
+  border-left-color: rgba(231, 231, 231, 1);
+}
+
+#ilec9f {
+  text-align: center;
+}
+
+#i17u1m {
+  text-align: center;
+}
